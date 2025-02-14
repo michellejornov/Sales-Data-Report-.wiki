@@ -1,6 +1,6 @@
-# Welcome to the Sales-Data-Report
+## # Welcome to the Sales-Data-Report
 
-## Outline
+## ### ## Outline
 ### Part 1: Data Analytics Overview and Planning
 Import the CSV files into Excel.
 
