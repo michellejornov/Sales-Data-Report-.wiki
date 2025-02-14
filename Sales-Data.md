@@ -14,7 +14,7 @@ Create graphs to visualize sales trends. [LINK](https://github.com/michellejorno
 
 ### Part 4: Automate Data Manipulation in Excel
 Automate Data Manipulation in Excel
-Write macros to automate repetitive tasks. LINK
+Write macros to automate repetitive tasks. 
 
 ### Part 6: Database Management and SQL
 Import cleaned and transformed data into an SQL database.
@@ -23,7 +23,7 @@ Use SQL queries to extract specific insights, such as identifying the best-selli
 ### Part 7: Data-Driven Decision Making
 Analyze the data to answer business questions such as:
 What products are underperforming?
-What are the peak sales times? [LINK](https://github.com/michellejornov/Mid-term-Data-Analysis-Project/blob/main/Midterm%20Product%20Data%20Script-9.sql)LINK
+What are the peak sales times? [LINK](https://github.com/michellejornov/Mid-term-Data-Analysis-Project/blob/main/Midterm%20Product%20Data%20Script-9.sql)
 
 ### Deliverables: 
 Excel spreadsheets with cleaned and analyzed data.
